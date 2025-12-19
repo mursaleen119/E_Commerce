@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block title %}Admin Dashboard{% endblock %}
+{% block content %}
+<div style="max-width:600px;margin:40px auto;background:#fff;border-radius:12px;border:2px solid #242b2dff;box-shadow:0 4px 24px rgba(0,0,0,0.10);padding:32px;font-family:'Segoe UI',Arial,sans-serif;">
+  <h2 style="text-align:center;color:#2d3a4b;font-weight:600;">Welcome to the Admin Dashboard</h2>
+  <p style="text-align:center;">You are logged in as <strong>{{ user.username }}</strong>.</p>
+</div>
+{% endblock %}
