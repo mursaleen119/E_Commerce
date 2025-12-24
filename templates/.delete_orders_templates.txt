@@ -1,0 +1,2 @@
+order_product.html
+order_success.html

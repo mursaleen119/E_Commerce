@@ -13,14 +13,14 @@ class UnifieldUserForm(UserCreationForm):
         fields = UserCreationForm.Meta.fields + ('first_name', 'last_name', 'email', 'is_admin')
 
     def save(self, commit=True):
-        user = super().save(commit=False)
-        user.first_name = self.cleaned_data['first_name']
-        user.last_name = self.cleaned_data['last_name']
-        user.email = self.cleaned_data['email']
-        user.is_staff = self.cleaned_data['is_admin']
+        User = super().save(commit=False)
+        User.first_name = self.cleaned_data['first_name']
+        User.last_name = self.cleaned_data['last_name']
+        User.email = self.cleaned_data['email']
+        User.is_staff = self.cleaned_data['is_admin']
         if commit:
-            user.save()
-        return user
+            User.save()
+        return User
         
         
         
